@@ -3,7 +3,7 @@
 Source of the live Agent WolfPack landing page (https://goagentwolfpack.com).
 
 - Plain static site: `index.html`, `app.js`, images in `assets/` and `b/`.
-- Extra pages: `brochure.html`, `wpbrochure.html`.
+- Extra pages: `brochure.html`, `wpbrochure.html`, `mentor.html` (the mentorship offer, live at `/mentor`).
 - Hosting: Vercel project `agent-wolfpack`. Settings are in `vercel.json`.
 - Pushing to `main` publishes to the live site.
 
